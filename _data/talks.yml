@@ -1,4 +1,17 @@
 talks:
+  - id: "iasc26"
+    title: "Controlling Controlled-Channel Attacks: The Art of Blurring Enclave Page-Access Traces in Space and Time"
+    author: ['Jo Van Bulck']
+    venue: "Intel Academic Security Conference"
+    month: "September 28"
+    year: 2026
+    location: "Portland, US"
+    type: "Invited talk"
+    abstract: |
+      Trusted Execution Environments pioneered by Intel SGX have long been plagued by privileged software side-channel attacks, among which page-access tracking stands out as a versatile "controlled-channel" attack primitive. These attacks span two orthogonal dimensions: the temporal resolution at which an adversary samples enclave execution, and the spatial granularity at which access patterns leak. This talk traces the decade-long arms race along both. Our early work on SGX-Step established interrupt-driven single-stepping as the de facto framework for pushing temporal resolution to individual instructions, ultimately leading to the Intel AEX-Notify hardware-software co-design that closes this temporal gap on production silicon.
+      
+      AEX-Notify, however, leaves spatial leakage through page faults out of scope. Our recent work on TLBlur addresses this gap by "blurring" page-access traces across both space and time. TLBlur combines automated compiler instrumentation and binary rewriting to ensure that, following an interrupt, the processor's TLB is transparently repopulated before subsequent enclave accesses can reveal page-level information. Together, these works show that vertically integrated hardware-software co-design across the system stack allows to deploy robust controlled-channel mitigations on today's hardware.
+
   - id: "starter26"
     title: "Van bit tot bug: Doorheen de lagen van de systeemstack"
     author: ['Jo Van Bulck']

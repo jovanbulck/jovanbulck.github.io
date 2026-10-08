@@ -1,4 +1,20 @@
 awards:
+  - title: "Intel Hardware Security Academic Award Finalist"
+    venue: "Intel Academic Security Conference"
+    paper: "usenix25-tlblur"
+    label: "TLBlur paper"
+    month: "September 30"
+    year: 2026
+    url: "https://www.intel.com/content/www/us/en/security/security-practices/hardware-security-award-2026.html"
+
+  - title: "Intel Hardware Security Academic Award Finalist"
+    venue: "Intel Academic Security Conference"
+    paper: "oakland26-batteringram"
+    label: "Battering RAM paper"
+    month: "September 30"
+    year: 2026
+    url: "https://www.intel.com/content/www/us/en/security/security-practices/hardware-security-award-2026.html"
+
   - title: "Pwnie Award for Best Server-Side/Cloud Bug"
     venue: "DEFCON 2026"
     paper: "oakland26-batteringram"
