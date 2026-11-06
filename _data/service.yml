@@ -1,4 +1,9 @@
 chair:
+  - id: 'DIMVA 2027'
+    role: 'PC co-chair'
+    long: '24rd Conference on Detection of Intrusions and Malware & Vulnerability Assessment'
+    url: 'https://www.dimva.org/dimva2027/'
+
   - id: 'USENIX Security 2027'
     long: '36th USENIX Security Symposium'
     role: 'Open Science and Compliance Chair'
@@ -49,6 +54,9 @@ grant:
     years: [ 2025 ]
 
   - id: 'Dutch Research Council - NWO'
+    years: [ 2026 ]
+
+  - id: 'German Research Foundation - DFG'
     years: [ 2026 ]
 
 pc:
