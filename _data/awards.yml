@@ -9,8 +9,8 @@ awards:
 
   - title: "Intel Hardware Security Academic Award Finalist"
     venue: "Intel Academic Security Conference"
-    paper: "oakland26-batteringram"
-    label: "Battering RAM paper"
+    paper: "oakland25-badram"
+    label: "BadRAM paper"
     month: "September 30"
     year: 2026
     url: "https://www.intel.com/content/www/us/en/security/security-practices/hardware-security-award-2026.html"

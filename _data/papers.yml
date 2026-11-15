@@ -131,7 +131,7 @@ pubs:
     venue: "47th IEEE Symposium on Security and Privacy"
     acro: "S&P"
     year: 2026
-    award: "2026 Pwnie Award for Best Server-Side/Cloud Bug, Intel Hardware Security Academic 2026 Award Finalist, "
+    award: "2026 Pwnie Award for Best Server-Side/Cloud Bug"
     badge: "Artifacts evaluated: Available"
     github: "https://github.com/batteringramattack/batteringram"
     bibtex: "demeulemeester2026batteringram"
@@ -295,6 +295,7 @@ pubs:
     acro: "S&P"
     year: 2025
     cve: "CVE-2024-21944"
+    award: "Intel Hardware Security Academic Award 2026 Finalist"
     github: "https://github.com/badramattack/badram"
     bibtex: "demeulemeester25badram"
     website: "https://badram.eu/"
