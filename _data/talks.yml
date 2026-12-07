@@ -1,4 +1,18 @@
 talks:
+  - id: "industry26"
+    title: "A cybersecurity perspective on current and future RISC-V technology"
+    author: ['Marton Bognar', 'Jo Van Bulck']
+    venue: "Cybersecurity Industry Day"
+    month: "December 3"
+    year: 2026
+    website: "https://cybersecurity-industry-day.be/"
+    location: "Mechelen, Belgium"
+    type: "Breakout session"
+    abstract: |
+      RISC-V is an open instruction set architecture that is rapidly gaining traction in the market. Often pitched as “the Linux of hardware”, it promises freedom from vendor lock-in and room for innovation. Yet, openness alone does not guarantee security.
+      
+      In this breakout session, we draw on more than 5 years of DistriNet research into RISC-V security, covering both commercial chips and research prototypes. On the one hand, RISC-V’s openness creates unique opportunities for hardware security research and for clean-slate commercial designs that build in security from the start. On the other hand, the young ecosystem is repeating mistakes that other CPU families made, and often fixed, years ago.
+
   - id: "iasc26"
     title: "Controlling Controlled-Channel Attacks: The Art of Blurring Enclave Page-Access Traces in Space and Time"
     author: ['Jo Van Bulck']

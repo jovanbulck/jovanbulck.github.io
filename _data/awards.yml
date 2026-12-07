@@ -1,4 +1,11 @@
 awards:
+  - title: "ACM SIGSAC Outstanding Early-Career Researcher Award"
+    venue: "ACM CCS"
+    month: "November 17"
+    year: 2026
+    url: "https://www.sigsac.org/ccs/CCS2026/program/awards.html"
+    citation: "For pioneering research on the security of trusted execution environments and modern processors, from microarchitectural and memory-interposition attacks to hardware-software defenses that have been adopted in commodity CPUs."
+
   - title: "Intel Hardware Security Academic Award Finalist"
     venue: "Intel Academic Security Conference"
     paper: "usenix25-tlblur"
